@@ -1,0 +1,41 @@
+{
+  "datum": "2026-11-15",
+  "metod": "Samma scikit-image astronaututsnitt, 640x480, CPU. 24 körningar per del, första 4 exkluderade. Inte total kamerafördröjning.",
+  "fore": {
+    "stor_mask": {
+      "median_ms": 167.23,
+      "p95_ms": 188.81
+    },
+    "video_utan_profil": {
+      "median_ms": 114.28,
+      "p95_ms": 125.54
+    },
+    "video_med_profil": {
+      "median_ms": 27.13,
+      "p95_ms": 31.0
+    },
+    "registrering_live": {
+      "median_ms": 25.08,
+      "p95_ms": 27.27
+    }
+  },
+  "efter": {
+    "stor_mask": {
+      "median_ms": 5.68,
+      "p95_ms": 5.96
+    },
+    "video_utan_profil": {
+      "median_ms": 20.38,
+      "p95_ms": 25.44
+    },
+    "video_med_profil": {
+      "median_ms": 27.93,
+      "p95_ms": 32.36
+    },
+    "registrering_live": {
+      "median_ms": 16.24,
+      "p95_ms": 17.56
+    }
+  },
+  "begransning": "En närbild och högst en profil. Utökad utvärdering av verkliga kameror, rörelse och gruppbilder återstår."
+}

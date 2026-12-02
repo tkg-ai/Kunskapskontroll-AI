@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Privata filer
+data/
+models/
+.env
+.env.*
+
+# Lokala resultat
+outputs/
+.venv-notebook/
+.streamlit/secrets.toml
+~$*
+~WR*.tmp
+*.pem
+*.key
+
+# Bara databeskrivningen och dessa sammanställda resultat ingår.
+/Del 2/data/*
+!/Del 2/data/
+!/Del 2/data/README.md
+!/Del 2/data/exempel_maskering.png
+!/Del 2/data/privcam_mobilvy.png
+!/Del 2/data/resultat/
+/Del 2/data/resultat/*
+!/Del 2/data/resultat/jamforelse_1_3_5.csv
+!/Del 2/data/resultat/jamforelse_1_3_5.json
+!/Del 2/data/resultat/kameratid_2026-11-15.json

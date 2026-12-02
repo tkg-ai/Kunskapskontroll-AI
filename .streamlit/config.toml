@@ -1,0 +1,11 @@
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 100
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"

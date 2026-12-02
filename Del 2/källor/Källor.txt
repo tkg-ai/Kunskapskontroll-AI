@@ -1,0 +1,44 @@
+Kursmaterial
+
+Lär dig AI från grunden, övningarna till kapitel 2 (träning, validering och test), kapitel 4 (klassificering) och kapitel 8 (CNN och förtränade modeller).
+Lektionens kodexempel presentation_pretrained_models_v2.ipynb, delen om transfer learning med MobileNetV2.
+
+Bilder och dataset
+
+Astronauten, personen vid kameran och kaffekoppen i första bildtestet kommer från scikit-image.
+Exempelbilden i README använder också astronauten (NASA) och personen vid kameran (foto av Lav Varshney).
+https://scikit-image.org/docs/stable/api/skimage.data.html
+
+Ansiktsbilderna i igenkänningstestet kommer från Labeled Faces in the Wild (LFW), University of Massachusetts Amherst. Datasetet finns beskrivet hos scikit-learn.
+https://scikit-learn.org/stable/modules/generated/sklearn.datasets.fetch_lfw_people.html
+
+Modeller
+
+Haar från OpenCV användes för att hitta ansikten i det första jämförelsetestet.
+https://github.com/opencv/opencv/blob/4.x/data/haarcascades/haarcascade_frontalface_default.xml
+
+YuNet och SFace hämtades från OpenCV Zoo. YuNet hittar ansikten och SFace jämför dem med registrerade personer.
+https://github.com/opencv/opencv_zoo/tree/main/models/face_detection_yunet
+https://github.com/opencv/opencv_zoo/tree/main/models/face_recognition_sface
+
+ResNet50 och MobileNetV2 från Keras användes i jämförelsen av förtränade modeller.
+https://keras.io/api/applications/
+
+Webbappen
+
+Streamlits knappar och Material-symboler för bland annat kamera, video och lägg till person.
+https://docs.streamlit.io/develop/api-reference/widgets/st.button
+
+streamlit-webrtc för livevideo och beskrivningen av när ett TURN-relä behövs.
+https://github.com/whitphx/streamlit-webrtc
+
+Streamlit Community Cloud för att dela appen och läsa anslutningsuppgifter via Secrets.
+https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/secrets-management
+
+Metered är TURN-tjänsten jag använde för att testa livekameran över internet.
+https://www.metered.ca/stun-turn
+
+Cloudflare TURN är ett av alternativen för att skicka videon via ett relä.
+https://developers.cloudflare.com/realtime/turn/
+
+Jag fick hjälp av ChatGPT med förslag på modeller och första bildtestet, och med hur mina idéer om knappar och layout kunde göras i kod.
